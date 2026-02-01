@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "card notions",
+    "slug": "card-notions",
+    "version": "1.0.10",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "cardnotion",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "enableFTS": true,
+    "useSQLCipher": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alcadakilundica.cardnotions",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "versionCode": 3,
+      "adaptiveIcon": {
+        "backgroundColor": "#243669",
+        "foregroundImage": "./assets/images/android-icon-foreground.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.alcadakilundica.cardnotions"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#243669",
+          "dark": {
+            "backgroundColor": "#243669"
+          }
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ed460d88-9bd0-4b3c-b7bc-fbab7f10b5d4"
+      }
+    }
+  }
+}
